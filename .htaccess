@@ -1,0 +1,14 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /praktikum-web/login-panel/
+    
+    # Jangan rewrite jika file atau folder sudah ada
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    
+    # Rewrite login.php ke route.php dengan page=login
+    RewriteRule ^login\.php$ route.php?page=login [QSA,L]
+    
+    # Rewrite regis.php ke route.php dengan page=regis
+    RewriteRule ^regis\.php$ route.php?page=regis [QSA,L]
+</IfModule>

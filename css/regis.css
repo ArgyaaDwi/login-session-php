@@ -1,0 +1,121 @@
+body {
+    font-family: 'Poppins', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 40px 20px;
+    /* box-sizing: border-box; */
+}
+
+.registration-container {
+    width: 100%;
+    max-width: 450px;
+    /* Lebar maksimal */
+    padding: 30px;
+    /* border-radius: 8px; */
+    /* box-shadow: 0 4px 15px rgba(0,0,0,0.1); */
+    text-align: center;
+}
+
+h2 {
+    color: #333;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-bottom: 8px;
+    color: #555;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+    outline: none;
+    transition: all 0.3s ease;
+    font-size: 14px;
+}
+
+input:focus {
+    border-color: #4a89bd;
+    box-shadow: 0 0 5px rgba(74, 137, 189, 0.3);
+}
+
+.btn-registration {
+    display: block;
+    align-items: left;
+    padding: 12px;
+    background: linear-gradient(to bottom, #4a89bd 0%, #356fa1 100%);
+    border: 1px solid #2e5d84;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    transition: opacity 0.3s;
+    margin-top: 10px;
+}
+
+.btn-registration:hover {
+    opacity: 0.9;
+}
+
+.error-msg {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    border: 1px solid #f5c6cb;
+}
+
+.success-msg {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    border: 1px solid #c3e6cb;
+}
+
+.footer-links {
+    text-align: left;
+    margin-top: 20px;
+}
+
+.footer-links a {
+    color: #4a89bd;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+
+@media (max-width: 480px) {
+    .registration-container {
+        padding: 20px;
+    }
+}
